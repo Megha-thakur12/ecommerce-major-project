@@ -1,0 +1,47 @@
+
+.auth-container {
+  min-height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f1f3f6;
+}
+
+.auth-box {
+  width: 350px;
+  padding: 30px;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.auth-box h2 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.auth-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.auth-box input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  font-size: 14px;
+}
+
+.auth-box button {
+  padding: 12px;
+  border: none;
+  background: #2874f0;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.auth-box p {
+  text-align: center;
+  margin-top: 20px;
+}

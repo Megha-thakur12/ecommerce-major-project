@@ -1,0 +1,148 @@
+
+.cart-page {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.cart-page h1 {
+  font-size: 30px;
+  margin-bottom: 30px;
+}
+
+.cart-items {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+}
+
+.cart-item img {
+  width: 140px;
+  height: 140px;
+  object-fit: contain;
+}
+
+.cart-item-info {
+  flex: 1;
+}
+
+.cart-item-info h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.cart-item-info p {
+  margin: 8px 0;
+  color: #555;
+}
+
+.quantity-control {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 15px 0;
+}
+
+.quantity-control button {
+  width: 32px;
+  height: 32px;
+  border: 1px solid #ccc;
+  background: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.quantity-control button:hover {
+  background: #f1f1f1;
+}
+
+.quantity-control span {
+  min-width: 25px;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.cart-item-info > button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 5px;
+  background: #e53935;
+  color: white;
+  cursor: pointer;
+}
+
+.cart-item-info > button:hover {
+  background: #c62828;
+}
+
+.cart-summary {
+  margin-top: 30px;
+  padding: 25px;
+  background: #ffffff;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  text-align: right;
+}
+
+.cart-summary h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.checkout-btn {
+  padding: 12px 28px;
+  border: none;
+  border-radius: 6px;
+  background: #2874f0;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.checkout-btn:hover {
+  background: #1259c7;
+}
+
+.cart-page > p {
+  text-align: center;
+  margin-top: 60px;
+  font-size: 18px;
+  color: #666;
+}
+
+/* Mobile */
+@media (max-width: 700px) {
+  .cart-page {
+    padding: 15px;
+  }
+
+  .cart-item {
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .cart-item img {
+    width: 90px;
+    height: 90px;
+  }
+
+  .cart-item-info h3 {
+    font-size: 16px;
+  }
+
+  .cart-summary {
+    text-align: center;
+  }
+}

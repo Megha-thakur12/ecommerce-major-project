@@ -1,0 +1,43 @@
+.products-page {
+  padding: 30px 40px;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.product-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  background: white;
+  border-radius: 4px;
+}
+
+.product-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+}
+
+.product-card h3 {
+  font-size: 16px;
+}
+
+.product-card p {
+  color: #777;
+}
+
+.product-card h4 {
+  font-size: 18px;
+}
+
+.product-card button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: #ff9f00;
+  color: white;
+  cursor: pointer;
+}
